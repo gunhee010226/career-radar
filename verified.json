@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T11:44:12+09:00",
+  "updated": "2026-12-01T12:44:41+09:00",
   "status": {
-    "공식 원문 조사": "현대모비스 3직무 및 SFA 20직무 공식 상세 재확인. 신규 검증 없음. SFA 직무별 자격 미확인.",
-    "포털 탐색": "13개 지정 도메인 묶음 공개 검색. LinkedIn·캐치·인크루트 결과 확보, 나머지 10개 개별 결과 미확인. 비엠씨 경력 7년 직무 공식 접수 상태 미확인으로 제외.",
+    "공식 원문 조사": "현대모비스 3직무 및 SFA 20직무 재확인, AUMOVIO 및 BorgWarner 각 1직무 신규. SFA 세부 자격 미확인.",
+    "포털 탐색": "13개 지정 도메인 묶음 검색. 캐치·자소설닷컴·LinkedIn 결과 확보. 사람인·잡코리아·링커리어·리멤버·피플앤잡·원티드·인크루트·Indeed·고용24·잡플래닛 개별 결과 미확인.",
     "제한": "전체 시장 조사 미완료, 급여 우위 및 상위 50% 미검증, 운영 사이트 반영 미확인."
   },
   "jobs": [
@@ -18,7 +18,7 @@
       "elig": "신입 포함",
       "reason": "의왕연구소. 조향·현가 부품 설계 검증, DV/PV 및 양산 품질. 기졸업자 또는 2027년 2월 졸업 예정자, 공인 영어성적 필요.",
       "url": "https://careers.mobis.com/jobs-view?seq=4215",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-기구설계(반도체)",
@@ -32,7 +32,7 @@
       "elig": "확인 필요",
       "reason": "동탄 또는 아산 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-기구설계(클린물류)",
@@ -46,7 +46,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-시뮬레이션(기류)",
@@ -60,7 +60,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-2차전지 시스템설계",
@@ -74,7 +74,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-시스템설계(반도체)",
@@ -88,7 +88,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "mobis-4216",
@@ -102,7 +102,22 @@
       "elig": "신입 포함",
       "reason": "의왕연구소. 차량 전장품 고장 분석 및 시스템 검증. 기졸업자 또는 2027년 2월 졸업 예정자, 공인 영어성적 필요.",
       "url": "https://careers.mobis.com/jobs-view?seq=4216",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
+    },
+    {
+      "id": "aumovio-REF8960P",
+      "company": "AUMOVIO Korea Ltd.",
+      "role": "Mechanical Engineer – ADAS HPC (High-Performance Computing) Systems & Liquid Cooling (Orin/Thor) in Architecture and Network Solutions R&D | AUMOVIO Korea",
+      "type": "외국계",
+      "start": "",
+      "end": "",
+      "endAt": "",
+      "fit": 78,
+      "elig": "확인 필요",
+      "reason": "성남. 차량용 컴퓨팅 장치 기구 및 액체냉각 설계, 시험 검증. ECU 기구설계 및 열관리 실무 요구, 연수 미공개. 채용 완료 시까지 접수.",
+      "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF8960P-p-7f707fc29188a14cc815902be6d2a8af/mechanical-engineer---hpc-high-performance-computer-systems-liquid-cooling-in-architecture-and-network-solutions--aumovio-korea/",
+      "checkedAt": "2026-12-01T12:44:41+09:00",
+      "discoverySource": "LinkedIn"
     },
     {
       "id": "sfa-1561-솔루션개발(Digital Twin)",
@@ -116,7 +131,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-솔루션개발(예지보전)",
@@ -130,7 +145,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-물류연구소(컨설팅및시스템설계)",
@@ -144,7 +159,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-시뮬레이션(물동량)",
@@ -158,7 +173,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-PM(반도체)",
@@ -172,7 +187,7 @@
       "elig": "확인 필요",
       "reason": "아산 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-제어설계(PC)",
@@ -186,7 +201,7 @@
       "elig": "확인 필요",
       "reason": "아산 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-제어설계(PLC)",
@@ -200,7 +215,7 @@
       "elig": "확인 필요",
       "reason": "아산 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-PM(물류)",
@@ -214,7 +229,7 @@
       "elig": "확인 필요",
       "reason": "동탄 또는 아산 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-물류시스템설계(정보)",
@@ -228,7 +243,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-기술영업(글로벌 RMH)",
@@ -242,7 +257,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-기술영업(반도체)",
@@ -256,7 +271,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-S/W 개발",
@@ -270,7 +285,7 @@
       "elig": "확인 필요",
       "reason": "동탄 또는 아산 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-구매",
@@ -284,7 +299,22 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
+    },
+    {
+      "id": "borgwarner-R2026-4413",
+      "company": "BorgWarner",
+      "role": "Mechanical Engineer, Senior",
+      "type": "외국계",
+      "start": "",
+      "end": "",
+      "endAt": "",
+      "fit": 30,
+      "elig": "경력 미충족",
+      "reason": "평택. VCT 생산공정 개발 및 자동화. 제조 엔지니어링 경력 최소 5년. 공식 상세 Apply 표시, 접수 종료일 미공개.",
+      "url": "https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Mechanical-Engineer--Senior_R2026-4413",
+      "checkedAt": "2026-12-01T12:44:41+09:00",
+      "discoverySource": "LinkedIn"
     },
     {
       "id": "sfa-1561-물류영업",
@@ -298,7 +328,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "mobis-4218",
@@ -312,7 +342,7 @@
       "elig": "경력 미충족",
       "reason": "의왕연구소. PLC 및 자동화 설비 제어. 관련 경력 6년 이상(석사 4년 이상), PLC 실무 필수.",
       "url": "https://careers.mobis.com/jobs-view?seq=4218",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     },
     {
       "id": "sfa-1561-해외영업(중화권)",
@@ -326,7 +356,7 @@
       "elig": "확인 필요",
       "reason": "동탄 근무, 공고 전체 경력 무관 표기이나 직무별 상세 자격은 이미지 공고문 확인 필요.",
       "url": "https://recruit.sfa.co.kr/sfa/recruit?id=1561&pg=1",
-      "checkedAt": "2026-12-01T11:44:12+09:00"
+      "checkedAt": "2026-12-01T12:44:41+09:00"
     }
   ]
 }
