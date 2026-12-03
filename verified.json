@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04T06:39:20+09:00",
+  "updated": "2026-12-04T07:44:38+09:00",
   "status": {
-    "공식 원문 조사": "현대모비스 생산관리·회로설계 2건 재검증, 신규 0건, 제거 0건. 헬러코리아 사람인 상세 확인, 재사용 조건 미확인으로 보류. FST 및 GST 후보 공식 원문 미확인. 전체 시장 및 급여 우위·상위 50% 미검증.",
+    "공식 원문 조사": "현대모비스 모터설계 및 AUMOVIO 기구·액체냉각 2건 재검증, 신규 0건, 제거 0건. 전체 시장 및 급여 우위·상위 50% 미검증.",
     "사람인": "공개 검색 결과 확보",
-    "잡코리아": "공개 검색 결과 확보",
+    "잡코리아": "묶음 공개 검색 요청, 개별 결과 미확인",
     "캐치": "공개 검색 결과 확보",
     "자소설닷컴": "묶음 공개 검색 요청, 개별 결과 미확인",
     "LinkedIn": "묶음 공개 검색 요청, 개별 결과 미확인",
@@ -29,7 +29,7 @@
       "elig": "신입 포함",
       "reason": "의왕연구소. 로봇 모터 전자기·구조 설계 및 시험. 기졸업자 또는 2027년 2월 졸업예정자, 공인 영어성적 필요.",
       "url": "https://careers.mobis.com/jobs-view?seq=4233",
-      "checkedAt": "2026-12-04T04:32:55+09:00"
+      "checkedAt": "2026-12-04T07:44:38+09:00"
     },
     {
       "id": "mobis-4219",
@@ -127,7 +127,7 @@
       "elig": "확인 필요",
       "reason": "성남. 차량용 컴퓨팅 장치 기구 및 액체냉각 설계, 시험 검증. ECU 기구설계 및 열관리 실무 요구, 연수 미공개. 채용 완료 시까지 접수.",
       "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF8960P-p-7f707fc29188a14cc815902be6d2a8af/mechanical-engineer---hpc-high-performance-computer-systems-liquid-cooling-in-architecture-and-network-solutions--aumovio-korea/",
-      "checkedAt": "2026-12-03T14:13:11+09:00",
+      "checkedAt": "2026-12-04T07:44:38+09:00",
       "discoverySource": "LinkedIn"
     },
     {
