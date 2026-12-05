@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T06:10:39+09:00",
+  "updated": "2026-12-06T07:10:30+09:00",
   "status": {
-    "공식 원문 조사": "SFA 20개 직무 접수기간 및 근무지 재검증 20건, 신규 0건. 직무별 세부 요건 미확인. 나머지 확인시각 유지. 전체 시장 및 기업 순위 미검증.",
-    "채용포털": "13개 지정 도메인 묶음 공개 검색, 잡코리아 결과 확보(HL만도·HL클레무브). 나머지 12개 개별 결과 미확인. 공식 상세 미확인으로 등록 보류."
+    "공식 원문 조사": "AUMOVIO 기구설계 1건 외부 공식 접수처 재검증 및 URL 정정. 관련 2건은 외부 상세 검증 미완료로 보류. 나머지 기존 확인시각 유지. 전체 시장·급여 우위·기업 순위 미검증.",
+    "채용포털": "13개 지정 도메인 묶음 검색 시도, 잡코리아 HL클레무브 결과 확보. 나머지 12개 개별 결과 미확인."
   },
   "jobs": [
     {
@@ -114,8 +114,8 @@
       "fit": 78,
       "elig": "확인 필요",
       "reason": "성남. 차량용 컴퓨팅 장치 기구 및 액체냉각 설계, 시험 검증. ECU 기구설계 및 열관리 실무 요구, 연수 미공개. 채용 완료 시까지 접수.",
-      "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF8960P-p-7f707fc29188a14cc815902be6d2a8af/mechanical-engineer---hpc-high-performance-computer-systems-liquid-cooling-in-architecture-and-network-solutions--aumovio-korea/",
-      "checkedAt": "2026-12-05T19:15:48+09:00",
+      "url": "https://jobs.smartrecruiters.com/Aumovio/744000163295318-mechanical-engineer-adas-hpc-high-performance-computing-systems-liquid-cooling-orin-thor-in-architecture-and-network-solutions-r-d-aumovio-korea",
+      "checkedAt": "2026-12-06T07:10:30+09:00",
       "discoverySource": "LinkedIn"
     },
     {
