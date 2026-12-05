@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-05T16:34:28+09:00",
+  "updated": "2026-12-05T19:15:48+09:00",
   "status": {
-    "공식 원문 조사": "기존 1개 재검증, 신규 0, 제거 0. 나머지 확인 시각 유지. 전체 시장, 급여 우위 및 상위 50% 미검증.",
+    "공식 원문 조사": "기존 AUMOVIO 1건 재검증, 신규 후보 3건 외부 지원 경로 추가 확인 필요로 보류. 신규 0, 제거 0. 전체 시장 및 급여 우위, 상위 50% 미검증.",
     "잡코리아": "검색 결과 확보",
     "고용24": "검색 결과 확보",
-    "기타 지정 11개 플랫폼": "묶음 검색 요청, 개별 결과 미확인",
+    "기타 지정 11개 플랫폼": "묶음 공개 검색 요청, 개별 결과 미확인",
+    "HL그룹": "공식 홈페이지 본문 접근 불가",
     "운영 사이트": "반영 미확인"
   },
   "jobs": [
@@ -118,7 +119,7 @@
       "elig": "확인 필요",
       "reason": "성남. 차량용 컴퓨팅 장치 기구 및 액체냉각 설계, 시험 검증. ECU 기구설계 및 열관리 실무 요구, 연수 미공개. 채용 완료 시까지 접수.",
       "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF8960P-p-7f707fc29188a14cc815902be6d2a8af/mechanical-engineer---hpc-high-performance-computer-systems-liquid-cooling-in-architecture-and-network-solutions--aumovio-korea/",
-      "checkedAt": "2026-12-04T19:29:03+09:00",
+      "checkedAt": "2026-12-05T19:15:48+09:00",
       "discoverySource": "LinkedIn"
     },
     {
